@@ -1,17 +1,32 @@
-# todo_list_provider
+# Todo List Provider
 
-A new Flutter project.
+## Deskripsi
+Todo List Provider adalah aplikasi manajemen tugas (To-Do List) yang dibuat menggunakan Flutter dengan state management Provider. Aplikasi ini membantu pengguna mencatat, mengelola, dan memantau daftar tugas sehari-hari secara mudah dan efisien.
 
-## Getting Started
+## Fitur
+- Menambahkan tugas baru
+- Menampilkan daftar tugas
+- Menandai tugas sebagai selesai
+- Menghapus tugas
+- State management menggunakan Provider
+- Tampilan sederhana dan responsif
 
-This project is a starting point for a Flutter application.
+## Teknologi yang Digunakan
+- Flutter
+- Dart
+- Provider
 
-A few resources to get you started if this is your first Flutter project:
+## Struktur Project
+lib/
+├── models/
+├── providers/
+├── screens/
+├── widgets/
+└── main.dart
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Cara Menjalankan Project
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Clone repository
+
+```bash
+git clone https://github.com/Akbar520-lab/todo_list_provider.git
